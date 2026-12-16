@@ -1,33 +1,68 @@
-# CampusRide Experiments 1 and 2 — Combined submission guide
+# CampusRide: Experiments 1 and 2
 
-**Student:** Yashvendra Singh (24BCE2567) · **Course:** BCSE301P Software Engineering Lab · **Faculty:** Prof. Anil Kumar K · **Project:** CampusRide — Smart Campus Shuttle Tracking and Bus Pass Management System · **Date:** 16 December 2026.
+**BCSE301P Software Engineering Lab**  
+**Student:** Yashvendra Singh · **Registration:** 24BCE2567  
+**Project:** CampusRide — Smart Campus Shuttle Tracking and Bus Pass Management System  
+**Project type:** Individual project · **Submission date:** 16 December 2026
 
-This combines the two experiments into one submission package while keeping their deliverables and record sections distinct. CampusRide remains an individual project, following the supplied solo-project clarification. ProjectLibre is not installed in this environment. The vendor-linked installer checksum did not match the checksum published on its download page, so it was not run. Experiment 2's native plan/baseline/Gantt PDF and in-tool verification remain pending. No final experiment tag is claimed.
+CampusRide is planned as a responsive web application for students, drivers and the transport office. It brings shuttle routes and stops, trip and GPS updates, live location, arrival estimates and digital bus-pass verification into one service. These two experiments establish the development approach and the work plan; they do not claim that the application has been implemented.
 
 ## Experiment 1 — Process model selection
 
-- [Process-model report](exp1-process-model.md)
-- [Decision matrix workbook (genuine Google Sheets export)](exp1-decision-matrix.xlsx)
-- [Experiment 1 ten-part record](exp1-record.md)
-- GitHub Project Board: [CampusRide Project Board](https://github.com/users/yashvendra-19/projects/1) with the 12 initial user stories.
-- Decision: Incremental Model, 4.25/5, supported by an initial technical prototype and individual planning/review practices. Do not describe the solo work as a multi-person Scrum team. The board has the five requested status options: Backlog, Sprint, In progress, Review and Done.
-- Verified: the unchanged source report copy, genuine workbook (scores 2.05, 2.15, 4.25, 3.35, 3.75 and 4.00), 12 assigned story issues, and the five requested status options. The lightweight `exp1-final` tag was created after the report, workbook and board were verified. `exp2-final` remains withheld until the required ProjectLibre deliverables are created and verified.
+The supplied report and original decision matrix are retained in the repository. The report selects the Incremental Model, scored 4.25/5, with Scrum-inspired planning and review practices adapted for one student. Its technical prototype is intended to address the main uncertainty: getting GPS updates from a trip into a useful, timely map view.
+
+| Deliverable | File or link |
+| --- | --- |
+| Process-model report | [exp1-process-model.md](exp1-process-model.md) |
+| Decision matrix workbook | [exp1-decision-matrix.xlsx](exp1-decision-matrix.xlsx) |
+| Ten-part experiment record | [exp1-record.md](exp1-record.md) |
+| GitHub backlog and board | [CampusRide Project Board](https://github.com/users/yashvendra-19/projects/1) |
+
+The workbook’s six model scores are Waterfall 2.05, V-Model 2.15, Incremental 4.25, Spiral 3.35, Prototyping 3.75 and Scrum 4.00. The weights total 100 and Incremental ranks first. Twelve story issues have been created and assigned to the student account. The board includes the requested workflow values: Backlog, Sprint, In Progress, Review and Done. GitHub also displays its built-in issue state (“Todo”) separately from the project’s Status field; the individual project field was checked as Backlog on the sampled issue. Review the board view before taking a screenshot for submission so its displayed grouping matches the requested five-column presentation.
 
 ## Experiment 2 — WBS and estimation
 
-- [`exp2-wbs/README.md`](exp2-wbs/README.md) — WBS, allocation, estimate and schedule status.
-- [Product-based WBS](exp2-wbs/wbs-product.drawio)
-- [Process-based WBS](exp2-wbs/wbs-process.drawio)
-- [Geographic WBS](exp2-wbs/wbs-geographic.drawio) — hypothetical allocation buckets only; no second developer/team is claimed.
-- [Role-based WBS](exp2-wbs/wbs-role.drawio) — all work-package owners are Yashvendra Singh.
-- [WBS dictionary](exp2-wbs/wbs-dictionary.md) — entry for every leaf WP.
-- [COCOMO and PERT workbook](exp2-wbs/exp2-estimation.xlsx) — formulas, O/M/P, Te, sigma, assumptions and cost.
-- [Project schedule CSV](exp2-wbs/project-schedule-import.csv) and [ProjectLibre import instructions](exp2-wbs/project-schedule-instructions.md).
-- [Editable Excalidraw Gantt](exp2-wbs/gantt-excalidraw.excalidraw) with a [matching PNG preview](exp2-wbs/gantt-excalidraw.png); the PNG is a programmatic preview, not an Excalidraw export.
-- [Editable network diagram](exp2-wbs/network-diagram.drawio).
-- [Experiment 2 ten-part record](exp2-wbs/exp2-record.md).
-- Pending: obtain and verify a checksum-matching ProjectLibre installer from the [official vendor page](https://projectlibre.com/projectlibre-desktop/), install it, import and check the schedule, assign the one actual resource, inspect critical path/resource allocation, save a genuine `.pod` and baseline, and export the Gantt PDF. `exp2-final` is not tagged while these requirements remain incomplete.
+The same 28 leaf work packages are carried across product, process, geographic and role views, the dictionary, estimation workbook and schedule. Geographic buckets are illustrative academic allocations only; this remains a solo project. Functional responsibility hats and the schedule resource all belong to Yashvendra Singh.
 
-## Records and AI use
+| Deliverable | File |
+| --- | --- |
+| Experiment 2 index and status | [exp2-wbs/README.md](exp2-wbs/README.md) |
+| Product WBS | [wbs-product.drawio](exp2-wbs/wbs-product.drawio) |
+| Process WBS | [wbs-process.drawio](exp2-wbs/wbs-process.drawio) |
+| Geographic WBS | [wbs-geographic.drawio](exp2-wbs/wbs-geographic.drawio) |
+| Role WBS | [wbs-role.drawio](exp2-wbs/wbs-role.drawio) |
+| Work-package dictionary | [wbs-dictionary.md](exp2-wbs/wbs-dictionary.md) |
+| COCOMO and PERT workbook | [exp2-estimation.xlsx](exp2-wbs/exp2-estimation.xlsx) |
+| Schedule import and instructions | [CSV](exp2-wbs/project-schedule-import.csv) · [instructions](exp2-wbs/project-schedule-instructions.md) |
+| Excalidraw Gantt | [editable source](exp2-wbs/gantt-excalidraw.excalidraw) · [PNG preview](exp2-wbs/gantt-excalidraw.png) |
+| Network diagram | [network-diagram.drawio](exp2-wbs/network-diagram.drawio) |
+| Ten-part experiment record | [exp2-record.md](exp2-wbs/exp2-record.md) |
 
-The individual ten-part records are maintained at [Experiment 1](exp1-record.md) and [Experiment 2](exp2-wbs/exp2-record.md). AI tools assisted with explanation, workbook creation, drafting and file generation; Yashvendra Singh must personally verify and understand all models, formulas, diagrams and estimates. No model, installation, screenshot, approval or ProjectLibre export is represented as complete unless it is present and verified.
+The provisional Basic COCOMO input is 3.0 KLOC. Using the workbook’s stated organic-mode assumptions gives 7.61 person-months, 5.40 months and an average staffing estimate of 1.41 people. The separate illustrative cost assumption is ₹60,000 per person-month, or approximately ₹456,394. PERT durations total 137.17 working days across the work packages. That task-level total differs from the macro COCOMO effort by about 14.96 person-days; the estimates describe different levels of the plan and should not be read as a single reconciled forecast. Spreadsheet formulas and independent arithmetic were inspected; Excel’s own recalculation engine was not run during this audit.
+
+The CSV has 28 summary rows, 28 work-package rows and 11 zero-duration review milestones. Its finish-to-start dependencies reference valid tasks and form an acyclic sequence; one student resource is assigned. The editable Excalidraw Gantt and draw.io network diagram were inspected against that schedule. The Gantt PNG is a programmatic preview, not an Excalidraw application export.
+
+### ProjectLibre items still required
+
+The desktop does not have ProjectLibre installed. A vendor-linked installer was downloaded for inspection, but its SHA-256 did not match the checksum published on the vendor download page, so it was not run. No genuine ProjectLibre `.pod`, saved baseline, ProjectLibre Gantt PDF or in-application critical-path/resource verification is included. The CSV and import instructions are preparation materials; they do not replace those required outputs.
+
+Before Experiment 2 can be marked complete, install a checksum-verified ProjectLibre release from the [official download page](https://projectlibre.com/projectlibre-desktop/), import the CSV, inspect dates/dependencies and the single resource, save the native project and baseline, and export the Gantt PDF. Compare the application plan with the supplied Excalidraw Gantt and network diagram, then update the record. Do not treat the Excalidraw image as a ProjectLibre export.
+
+## Verification and submission status
+
+| Check | Result |
+| --- | --- |
+| Experiment 1 report matches the supplied report | Pass; unchanged report copy |
+| Decision-matrix values and genuine workbook | Pass; scores and formulas inspected |
+| Twelve user-story issues and individual ownership | Pass; issues are assigned to `yashvendra-19` |
+| Five requested project Status values | Pass; values are configured; GitHub also shows a separate built-in “Todo” state |
+| Four WBS views and 28 consistent work packages | Pass; XML and identifier coverage checked |
+| Dictionary, PERT/COCOMO formulas and arithmetic | Pass with provisional inputs; formulas inspected and calculations independently checked |
+| Schedule links, milestones and sole resource | Pass for the CSV plan; ProjectLibre application verification pending |
+| Excalidraw Gantt and network view | Pass as editable source/preview; checked against schedule |
+| Native ProjectLibre plan, baseline and Gantt PDF | **Pending** |
+| Experiment 1 tag | `exp1-final` exists on the verified Experiment 1 commit |
+| Experiment 2 tag | Not created; required ProjectLibre deliverables remain pending |
+
+The individual ten-part records are linked above. AI tools assisted with analysis, drafting, spreadsheet work and artifact generation; the student should review the work and be prepared to explain the model choice, WBS, assumptions, formulas and estimates. No installation, software implementation, test execution, screenshot, approval or export is claimed unless identified above as actually completed.
+
