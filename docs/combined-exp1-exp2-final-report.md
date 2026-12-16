@@ -1,0 +1,124 @@
+# CampusRide — Combined Experiment 1 and Experiment 2 Report
+
+**BCSE301P Software Engineering Lab**  
+**Student:** Yashvendra Singh · **Registration:** 24BCE2567  
+**Project:** CampusRide — Smart Campus Shuttle Tracking and Bus Pass Management System  
+**Project type:** Individual project · **Date:** 16 December 2026  
+**Repository:** https://github.com/yashvendra-19/CampusRide
+
+## Project context
+
+CampusRide is planned as a responsive web application for students, drivers and the transport office. It covers shuttle routes and stops, trip assignment and start/end, driver GPS updates during active trips, live bus locations, approximate arrival times, and digital bus-pass QR verification. These experiments document a selected development process and a work/estimation plan. They do not claim that the application has been implemented.
+
+## Experiment 1 — Analysis and identification of a suitable process model
+
+### 1. Experiment identification and roles
+
+Experiment 1 of 10, performed 16 December 2026. CampusRide is an individual project. The student performs product, architecture, quality and repository responsibilities as needed; no additional team members are claimed.
+
+### 2. Aim
+
+Analyse the project characteristics and select a suitable process model with a weighted decision matrix.
+
+### 3. Tools
+
+Google Sheets (web application; version not displayed), GitHub and GitHub Projects (web applications; version not displayed), Python 3.12.16 with openpyxl 3.1.5 for workbook inspection. The project board is at https://github.com/users/yashvendra-19/projects/1. ProjectLibre was used for Experiment 2, not this experiment.
+
+### 4. Brief theory
+
+A software process model organises development activities, their order and outputs. The choice depends on requirement stability, technical risk, early-delivery needs, user feedback and traceability. The weighted score is the sum of criterion weight multiplied by model-fit rating, divided by 100.
+
+### 5. Procedure
+
+The project was described, six project factors were rated, six candidate models compared on six weighted criteria, and the weighted scores used to select a primary process model. A short technical prototype and selected planning/review practices were considered as adaptations for solo development.
+
+### 6. Outputs
+
+CampusRide serves students, drivers and a transport administrator. Students view routes, stops, active buses, estimated arrivals and their passes. Drivers manage assigned trips and share location during a trip. The administrator maintains buses, drivers, routes, stops, assignments and passes. Browser geolocation and an external map tile provider are dependencies. The first version excludes dedicated GPS hardware, guaranteed background tracking, machine-learning ETA prediction and unconfirmed institutional integrations.
+
+**Project-factor ratings (1–5):** requirement clarity 3; expected change 4; technical risk 4; need for early delivery 4; user availability 3; documentation/compliance need 3. The ratings are reasoned project judgements.
+
+**Candidate models and scores:** Waterfall 2.05; V-Model 2.15; Incremental 4.25; Spiral 3.35; Prototyping 3.75; Scrum 4.00.
+
+| Criterion | Weight | Waterfall | V-Model | Incremental | Spiral | Prototyping | Scrum |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Handles changing requirements | 20 | 1 | 1 | 4 | 4 | 5 | 5 |
+| Early working release | 20 | 1 | 1 | 5 | 2 | 3 | 5 |
+| Availability of user feedback | 15 | 1 | 1 | 4 | 3 | 5 | 5 |
+| Risk control | 20 | 2 | 4 | 4 | 5 | 3 | 3 |
+| Suitability for one developer | 15 | 4 | 2 | 5 | 2 | 4 | 3 |
+| Documentation and traceability | 10 | 5 | 5 | 3 | 4 | 2 | 2 |
+| **Weighted score / 5** | **100** | **2.05** | **2.15** | **4.25** | **3.35** | **3.75** | **4.00** |
+
+The actual decision-matrix workbook is `docs/exp1-decision-matrix.xlsx`. The criteria weights sum to 100. Incremental calculation: (20×4 + 20×5 + 15×4 + 20×4 + 15×5 + 10×3) / 100 = 4.25.
+
+**Initial backlog:** 12 user-story issues (US01–US12) are linked to the board and assigned to `yashvendra-19`. They cover sign-in, routes/stops, live map and freshness, ETA, digital pass, driver access, trip lifecycle, GPS sharing, transport data management, trip assignment and QR validation. Refer to the board for the issue text and acceptance criteria.
+
+### 7. Consistency check
+
+The workbook retains the six stated project ratings, criterion weights and model scores; weights total 100 and Incremental ranks first. This is the first experiment, so there are no earlier experiment artefacts to reconcile.
+
+### 8. Result and tailoring
+
+The Incremental Model is selected as the primary process (4.25/5). A short prototype will test the uncertain GPS-to-backend-to-map flow. Work is planned in approximately two-week increments, with a prioritised backlog, personal planning, feature testing, an end-of-increment review and retrospective notes. These are solo adaptations; no full Scrum team is claimed. Main risks include GPS staleness, intermittent connectivity, browser background restrictions, misleading ETA, location privacy and workload. Mitigations include showing freshness, handling permission denial, restricting updates to an authorised active trip, labelling ETA approximate and prioritising the core tracking flow.
+
+### 9. Repository and tag
+
+The report is `docs/exp1-process-model.md`; workbook is `docs/exp1-decision-matrix.xlsx`; board is https://github.com/users/yashvendra-19/projects/1. The `exp1-final` tag exists from the earlier verified Experiment 1 submission.
+
+### 10. AI-use declaration
+
+ChatGPT assisted with explanations and report structure; Gemini assisted with the Google Sheets workbook; Codex assisted with repository documentation and checks. The student should review and be able to explain the ratings, formulas and process choice.
+
+## Experiment 2 — Work breakdown structure and estimation
+
+### 1. Experiment identification
+
+Experiment 2 of 10, performed 16 December 2026, for CampusRide. Student: Yashvendra Singh (24BCE2567). Individual project.
+
+### 2. Aim
+
+Decompose the planned work into product, process, geographic and role views, and estimate size, effort, duration, staffing and illustrative cost.
+
+### 3. Tools
+
+Python 3.12.16 with openpyxl 3.1.5 was used to generate and inspect workbook and diagram artefacts. ProjectLibre Desktop 1.9.8 was used for the native plan, baseline and Gantt PDF. Versions of the Excalidraw and diagrams.net viewers were not recorded.
+
+### 4. Brief theory
+
+The WBS follows the 100% rule: children cover all and only their parent scope. Work packages should be estimable and assignable. Basic COCOMO gives macro-level effort, duration and average staffing from KLOC. PERT expected duration is (O+4M+P)/6; standard deviation is (P−O)/6.
+
+### 5. Procedure and adaptation
+
+The product WBS was decomposed into 28 work packages, then reorganised into process, geographic and role views using the same WP IDs. Geographic groupings are illustrative academic buckets, not separate teams or locations of hired staff. One student, Yashvendra Singh, is the owner/resource. In ProjectLibre, task rows, durations and dates were entered in the grid from the prepared schedule after direct CSV opening did not import the plan. The native plan contains the 28 work packages and 11 zero-duration review milestones in a serial finish-to-start chain. It has a baseline. Its task list is flat: the three-level breakdown is represented in the WBS diagrams rather than summary rows in the plan.
+
+### 6. Outputs
+
+Under `docs/exp2-wbs/`: four editable Draw.io WBS views (`wbs-product.drawio`, `wbs-process.drawio`, `wbs-geographic.drawio`, `wbs-role.drawio`); `wbs-dictionary.md`; `exp2-estimation.xlsx`; `project-schedule-import.csv` and schedule instructions; `network-diagram.drawio`; editable Excalidraw Gantt source and PNG preview; native ProjectLibre plan `CampusRide.pod`; and `CampusRide-Gantt.pdf`. The ProjectLibre PDF is a 10-page landscape export and was inspected. The Excalidraw Gantt image is a preview, not a ProjectLibre export.
+
+### 7. Consistency check
+
+The 28 WP identifiers are consistent across the four WBS views, dictionary, PERT workbook and schedule. Estimates satisfy positive O/M/P values with P≥M≥O. The native plan contains all 28 work packages and 11 milestones, uses a serial FS chain and one student resource. Its assumed start date, 4 January 2027, is a planning assumption, not an actual start. The plan is flat and does not show WBS summary rows.
+
+### 8. Result
+
+For the provisional 3.0 KLOC input, Basic COCOMO organic mode gives 7.61 person-months, 5.40 months and 1.41 average staff. At the illustrative rate of ₹60,000 per person-month, estimated cost is approximately ₹456,394. PERT work-package durations total 137.17 working days, about 14.96 person-days above the macro COCOMO effort when expressed at eight hours per workday. These are distinct estimate views and remain provisional; the workbook formulas were inspected, but Excel's recalculation engine was not run as part of this audit.
+
+### 9. Repository and status
+
+The Experiment 2 artefacts are under `docs/exp2-wbs/`. The ProjectLibre plan and PDF are present. The `exp2-final` tag is withheld because the native plan is flat rather than grouped by WBS summary rows; confirm that this presentation meets the professor's schedule example before tagging. The board's requested custom statuses are configured, but stories still in the default Todo column must be moved into the intended workflow columns and the resulting board checked. No `exp2-final` tag is claimed.
+
+### 10. AI-use declaration
+
+ChatGPT assisted with analysis and document structure; Gemini assisted with the Experiment 1 sheet; Codex assisted with WBS/estimate artefacts and repository checks. The student should review the work and be able to explain the hierarchy, estimates, assumptions and schedule. No application implementation or software test result is claimed.
+
+## Submission links
+
+- [Experiment 1 report](exp1-process-model.md)
+- [Experiment 1 decision matrix workbook](exp1-decision-matrix.xlsx)
+- [Experiment 2 deliverables and index](exp2-wbs/README.md)
+- [ProjectLibre native plan](exp2-wbs/CampusRide.pod)
+- [ProjectLibre Gantt PDF](exp2-wbs/CampusRide-Gantt.pdf)
+- [CampusRide Project Board](https://github.com/users/yashvendra-19/projects/1)
+
+
