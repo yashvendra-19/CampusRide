@@ -2,7 +2,7 @@
 
 ## Current environment status
 
-ProjectLibre Desktop is **not installed** in the available desktop/workspace environment: the expected Program Files and per-user program locations and Start Menu entries were checked, and no ProjectLibre executable was found. No installer was run, and no native `.pod`, ProjectLibre baseline, ProjectLibre Gantt PDF, or ProjectLibre-calculated network/critical-path output is claimed. The actual native project plan and Gantt PDF remain manual items.
+ProjectLibre Desktop is **not installed** in the available desktop/workspace environment: the expected Program Files and per-user program locations and Start Menu entries were checked, and no ProjectLibre executable was found. The vendor-linked SourceForge download page lists ProjectLibre 1.9.8 and publishes SHA-256 `32e46ba3ce7b3a81dc8ec648f6baf8f6f6056c8cf9203f75f8187e9e4637833f`; the downloaded MSI bytes measured `b8f38802d56721c2cf50af0fd6af997b56b6a3e2214b091e80d87e884335d710`, so it was not run. The download page is reached from the [official ProjectLibre Desktop page](https://projectlibre.com/projectlibre-desktop/). No native `.pod`, ProjectLibre baseline, ProjectLibre Gantt PDF, or ProjectLibre-calculated network/critical-path output is claimed. Obtain a checksum-matching installer from the official vendor link before any installation attempt.
 
 The CSV is an import-ready schedule source, not a native ProjectLibre file. The Excalidraw Gantt and draw.io network diagram are separate editable planning visuals generated from the same schedule data. Dates assume a Monday–Friday calendar with no holidays; ProjectLibre's configured calendar may shift dates.
 

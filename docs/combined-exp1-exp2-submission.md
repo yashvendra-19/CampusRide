@@ -2,7 +2,7 @@
 
 **Student:** Yashvendra Singh (24BCE2567) · **Course:** BCSE301P Software Engineering Lab · **Faculty:** Prof. Anil Kumar K · **Project:** CampusRide — Smart Campus Shuttle Tracking and Bus Pass Management System · **Date:** 16 December 2026.
 
-This combines the two experiments into one submission package while keeping their deliverables and record sections distinct. CampusRide remains an individual project, following the supplied solo-project clarification. ProjectLibre is not installed in this environment, so Experiment 2's native plan/baseline/Gantt PDF and in-tool verification remain pending. No final experiment tag is claimed.
+This combines the two experiments into one submission package while keeping their deliverables and record sections distinct. CampusRide remains an individual project, following the supplied solo-project clarification. ProjectLibre is not installed in this environment. The vendor-linked installer checksum did not match the checksum published on its download page, so it was not run. Experiment 2's native plan/baseline/Gantt PDF and in-tool verification remain pending. No final experiment tag is claimed.
 
 ## Experiment 1 — Process model selection
 
@@ -26,7 +26,7 @@ This combines the two experiments into one submission package while keeping thei
 - [Editable Excalidraw Gantt](exp2-wbs/gantt-excalidraw.excalidraw) with a [matching PNG preview](exp2-wbs/gantt-excalidraw.png); the PNG is a programmatic preview, not an Excalidraw export.
 - [Editable network diagram](exp2-wbs/network-diagram.drawio).
 - [Experiment 2 ten-part record](exp2-wbs/exp2-record.md).
-- Pending: install ProjectLibre from its official source on the desktop, import and check the schedule, assign the one actual resource, inspect critical path/resource allocation, save a genuine `.pod` and baseline, and export the Gantt PDF. `exp2-final` is not tagged while these requirements remain incomplete.
+- Pending: obtain and verify a checksum-matching ProjectLibre installer from the [official vendor page](https://projectlibre.com/projectlibre-desktop/), install it, import and check the schedule, assign the one actual resource, inspect critical path/resource allocation, save a genuine `.pod` and baseline, and export the Gantt PDF. `exp2-final` is not tagged while these requirements remain incomplete.
 
 ## Records and AI use
 
