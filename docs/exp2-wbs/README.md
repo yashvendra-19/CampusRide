@@ -15,10 +15,12 @@ At each parent, its listed children cover all and only that parent's project sco
 ## Estimates and schedule
 
 - [Estimation workbook](exp2-estimation.xlsx) contains formula cells for Basic COCOMO, PERT Te, sigma and person-hours, plus assumptions and schedule snapshot.
-- [ProjectLibre import schedule](project-schedule-import.csv) contains task IDs, outline levels, durations, predecessors, planned dates, milestones and the one resource.
-- [Import instructions/status](project-schedule-instructions.md) explains the ProjectLibre fallback and pending items.
+- [ProjectLibre source schedule](project-schedule-import.csv) contains task IDs, outline levels, durations, predecessors, planned dates, milestones and the one resource.
+- [ProjectLibre native plan](CampusRide.pod) was saved in ProjectLibre Desktop 1.9.8 with a baseline. [Gantt PDF](CampusRide-Gantt.pdf) is the application's export.
+- [Project schedule instructions and status](project-schedule-instructions.md) records how the app plan was made and the remaining hierarchy review.
 - [Editable Excalidraw Gantt source](gantt-excalidraw.excalidraw) and [PNG preview](gantt-excalidraw.png) show the same task sequence and review milestones.
 - [Editable network diagram](network-diagram.drawio) shows the same finish-to-start chain.
 - [Ten-part Experiment 2 record](exp2-record.md).
 
-ProjectLibre was not detected as installed. The CSV and diagrams are planning artefacts, not a native `.pod`, saved baseline or ProjectLibre PDF export. ProjectLibre-generated outputs remain pending; do not create `exp2-final` until they are completed and verified.
+The app plan contains the 28 work packages and 11 review milestones, assigned to one student and linked sequentially. The WBS diagrams show three levels; the app task list itself is flat and omits summary rows. Review whether the professor expects the hierarchy inside the ProjectLibre schedule before creating `exp2-final`.
+

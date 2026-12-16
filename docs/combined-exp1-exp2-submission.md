@@ -42,11 +42,11 @@ The provisional Basic COCOMO input is 3.0 KLOC. Using the workbook’s stated or
 
 The CSV has 28 summary rows, 28 work-package rows and 11 zero-duration review milestones. Its finish-to-start dependencies reference valid tasks and form an acyclic sequence; one student resource is assigned. The editable Excalidraw Gantt and draw.io network diagram were inspected against that schedule. The Gantt PNG is a programmatic preview, not an Excalidraw application export.
 
-### ProjectLibre items still required
+### ProjectLibre plan and remaining review
 
-The desktop does not have ProjectLibre installed. A vendor-linked installer was downloaded for inspection, but its SHA-256 did not match the checksum published on the vendor download page, so it was not run. No genuine ProjectLibre `.pod`, saved baseline, ProjectLibre Gantt PDF or in-application critical-path/resource verification is included. The CSV and import instructions are preparation materials; they do not replace those required outputs.
+ProjectLibre Desktop 1.9.8 was used to create [CampusRide.pod](exp2-wbs/CampusRide.pod), save a baseline and export [CampusRide-Gantt.pdf](exp2-wbs/CampusRide-Gantt.pdf). The exported PDF was rendered and inspected. The ProjectLibre task list includes 28 work packages and 11 zero-duration review milestones, assigned to one student resource and linked as a sequential finish-to-start chain; the application displays this chain as critical. The ProjectLibre task list is flat and does not include the WBS summary rows; the four editable WBS diagrams contain the three-level decomposition. The PDF is a ten-page landscape printout. The separate Excalidraw Gantt and Draw.io network diagram remain editable companion artefacts.
 
-Before Experiment 2 can be marked complete, install a checksum-verified ProjectLibre release from the [official download page](https://projectlibre.com/projectlibre-desktop/), import the CSV, inspect dates/dependencies and the single resource, save the native project and baseline, and export the Gantt PDF. Compare the application plan with the supplied Excalidraw Gantt and network diagram, then update the record. Do not treat the Excalidraw image as a ProjectLibre export.
+Before Experiment 2 can be tagged final, compare the flat ProjectLibre task list with the professor’s expected schedule hierarchy. If summary tasks are required in the application plan, add the seven WBS summary rows and indent their work packages, then refresh the baseline and PDF. The four WBS diagrams already preserve the required three-level decomposition. Do not treat the Excalidraw image as a ProjectLibre export.
 
 ## Verification and submission status
 
@@ -59,11 +59,11 @@ Before Experiment 2 can be marked complete, install a checksum-verified ProjectL
 | All 12 stories placed in the requested workflow columns | Fail / repair needed; four are in custom columns and eight remain in Todo |
 | Four WBS views and 28 consistent work packages | Pass; XML and identifier coverage checked |
 | Dictionary, PERT/COCOMO formulas and arithmetic | Pass with provisional inputs; formulas inspected and calculations independently checked |
-| Schedule links, milestones and sole resource | Pass for the CSV plan; ProjectLibre application verification pending |
+| Schedule links, milestones and sole resource | Pass; 28 work packages, 11 milestones, sequential FS chain and one assigned resource are visible in ProjectLibre |
 | Excalidraw Gantt and network view | Pass as editable source/preview; checked against schedule |
-| Native ProjectLibre plan, baseline and Gantt PDF | **Pending** |
+| ProjectLibre native plan, baseline and Gantt PDF | Pass; generated and inspected in ProjectLibre 1.9.8; task list is flat rather than grouped by WBS summary rows |
 | Experiment 1 tag | `exp1-final` exists on the verified Experiment 1 commit |
-| Experiment 2 tag | Not created; required ProjectLibre deliverables remain pending |
+| Experiment 2 tag | Not created; review the flat ProjectLibre task list against the professor’s required schedule hierarchy before tagging |
 
 The individual ten-part records are linked above. AI tools assisted with analysis, drafting, spreadsheet work and artifact generation; the student should review the work and be prepared to explain the model choice, WBS, assumptions, formulas and estimates. No installation, software implementation, test execution, screenshot, approval or export is claimed unless identified above as actually completed.
 

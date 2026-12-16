@@ -37,7 +37,7 @@ Start at [the combined submission guide](docs/combined-exp1-exp2-submission.md),
 
 - [WBS, estimation and schedule deliverables](docs/exp2-wbs/README.md)
 - Four editable WBS views, 28-entry dictionary, formula-based COCOMO/PERT workbook, schedule CSV, import instructions, editable Excalidraw Gantt, PNG preview and network diagram.
-- ProjectLibre was not detected. The vendor-linked installer checksum did not match the published value and was not run. A native `.pod`, baseline, ProjectLibre Gantt PDF and in-tool verification remain pending. Experiment 1 deliverables were verified and tagged `exp1-final`. Experiment 2 is not final because ProjectLibre outputs remain pending.
+- ProjectLibre Desktop 1.9.8 outputs are included: [native plan](docs/exp2-wbs/CampusRide.pod), saved baseline in the plan and [ProjectLibre Gantt PDF](docs/exp2-wbs/CampusRide-Gantt.pdf). The app task list contains 28 work packages and 11 milestones in a sequential FS chain, assigned to Yashvendra Singh. It is flat rather than grouped under WBS summary rows; review the professor’s schedule hierarchy requirement before tagging Experiment 2 final. The board view also still has eight stories in GitHub’s default Todo column.
 
 ## Repository structure
 
@@ -49,3 +49,4 @@ Start at [the combined submission guide](docs/combined-exp1-exp2-submission.md),
 - `tests/` — reserved for future test artefacts
 
 Google Sheets and GitHub Projects are web services that do not display product versions in the used views. Refer to the combined guide for Experiment 1 verification and pending ProjectLibre tasks.
+
