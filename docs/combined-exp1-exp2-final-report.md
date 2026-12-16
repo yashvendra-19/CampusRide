@@ -98,6 +98,10 @@ The product WBS was decomposed into 28 work packages, then reorganised into proc
 
 Under `docs/exp2-wbs/`: four editable Draw.io WBS views (`wbs-product.drawio`, `wbs-process.drawio`, `wbs-geographic.drawio`, `wbs-role.drawio`); `wbs-dictionary.md`; `exp2-estimation.xlsx`; `project-schedule-import.csv` and schedule instructions; `network-diagram.drawio`; editable Excalidraw Gantt source and PNG preview; native ProjectLibre plan `CampusRide.pod`; and `CampusRide-Gantt.pdf`. The ProjectLibre PDF is a 10-page landscape export and was inspected. The Excalidraw Gantt image is a preview, not a ProjectLibre export.
 
+**Figure — CampusRide Gantt chart (Excalidraw).** The editable Excalidraw source is `docs/exp2-wbs/gantt-excalidraw.excalidraw`; the chart image is embedded below and included in this report.
+
+![CampusRide Gantt chart created from the Excalidraw source](exp2-wbs/gantt-excalidraw.png)
+
 ### 7. Consistency check
 
 The generation manifest records all 28 WP identifiers and four views; a fresh visual 100% parent-child scope audit is not evidenced here. Dictionary/workbook/schedule consistency is not fully reverified in the original application in this pass. Estimates satisfy positive O/M/P values with P≥M≥O. The native plan contains all 28 work packages and 11 milestones, uses a serial FS chain and one student resource. Its assumed start date, 4 January 2027, is a planning assumption, not an actual start. The plan is flat and does not show hierarchical WBS summary rows with indented work packages.
