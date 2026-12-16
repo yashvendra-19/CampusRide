@@ -92,7 +92,7 @@ The WBS follows the 100% rule: children cover all and only their parent scope. W
 
 ### 5. Procedure and adaptation
 
-The product WBS was decomposed into 28 work packages, then reorganised into process, geographic and role views using the same WP IDs. Geographic groupings are illustrative academic buckets, not separate teams or locations of hired staff. One student, Yashvendra Singh, is the owner/resource. In ProjectLibre, task rows, durations and dates were entered in the grid from the prepared schedule after direct CSV opening did not import the plan. The native plan contains the 28 work packages and 11 zero-duration review milestones in a serial finish-to-start chain. It has a baseline. Its task list is flat: the three-level breakdown is represented in the WBS diagrams rather than summary rows in the plan.
+The product WBS was decomposed into 28 work packages, then reorganised into process, geographic and role views using the same WP IDs. Geographic groupings are illustrative academic buckets, not separate teams or locations of hired staff. One student, Yashvendra Singh, is the owner/resource. In ProjectLibre, task rows, durations and dates were entered in the grid from the prepared schedule after direct CSV opening did not import the plan. The native plan contains the 28 work packages and 11 zero-duration review milestones in a serial finish-to-start chain. It has a baseline. Its task list is flat and lacks hierarchical summary tasks and indented work packages matching the WBS.
 
 ### 6. Outputs
 
@@ -100,7 +100,7 @@ Under `docs/exp2-wbs/`: four editable Draw.io WBS views (`wbs-product.drawio`, `
 
 ### 7. Consistency check
 
-The generation manifest records all 28 WP identifiers and four views; a fresh visual 100% parent-child scope audit is not evidenced here. Dictionary/workbook/schedule consistency is not fully reverified in the original application in this pass. Estimates satisfy positive O/M/P values with P≥M≥O. The native plan contains all 28 work packages and 11 milestones, uses a serial FS chain and one student resource. Its assumed start date, 4 January 2027, is a planning assumption, not an actual start. The plan is flat and does not show WBS summary rows.
+The generation manifest records all 28 WP identifiers and four views; a fresh visual 100% parent-child scope audit is not evidenced here. Dictionary/workbook/schedule consistency is not fully reverified in the original application in this pass. Estimates satisfy positive O/M/P values with P≥M≥O. The native plan contains all 28 work packages and 11 milestones, uses a serial FS chain and one student resource. Its assumed start date, 4 January 2027, is a planning assumption, not an actual start. The plan is flat and does not show hierarchical WBS summary rows with indented work packages.
 
 ### 8. Result
 
