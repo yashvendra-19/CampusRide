@@ -1,0 +1,44 @@
+flowchart TB
+  CR["1 CampusRide"]
+  CR --> P1_1["1.1 Project governance and requirements"]
+  P1_1 --> WP01["1.1.1 WP01: Plan backlog, increments, risks and repository workflow"]
+  P1_1 --> WP02["1.1.2 WP02: Review student, driver and transport-office requirements"]
+  CR --> P1_2["1.2 Architecture and technical prototype"]
+  P1_2 --> WP03["1.2.1 WP03: Design modular architecture, API, data and privacy baseline"]
+  P1_2 --> WP04["1.2.2 WP04: Prototype GPS-to-backend-to-map location flow"]
+  CR --> P1_3["1.3 Identity, fleet and trip administration"]
+  P1_3 --> WP05["1.3.1 WP05: Implement student sign-in and student-role guard"]
+  P1_3 --> WP06["1.3.2 WP06: Implement driver sign-in and driver-role guard"]
+  P1_3 --> WP07["1.3.3 WP07: Manage buses, drivers, routes and ordered stops"]
+  P1_3 --> WP08["1.3.4 WP08: Assign a valid bus and driver to a route trip"]
+  CR --> P1_4["1.4 Driver trip and GPS sharing"]
+  P1_4 --> WP09["1.4.1 WP09: Implement assigned-trip start and end controls"]
+  P1_4 --> WP10["1.4.2 WP10: Request browser geolocation permission and capture updates"]
+  P1_4 --> WP11["1.4.3 WP11: Validate active trip and persist latest driver location"]
+  P1_4 --> WP12["1.4.4 WP12: Broadcast active bus locations to subscribed students"]
+  CR --> P1_5["1.5 Student live tracking and ETA"]
+  P1_5 --> WP13["1.5.1 WP13: Display routes and ordered stops to students"]
+  P1_5 --> WP14["1.5.2 WP14: Render identifiable active-bus markers on the student map"]
+  P1_5 --> WP15["1.5.3 WP15: Show last update time and stale/unavailable status"]
+  P1_5 --> WP16["1.5.4 WP16: Calculate and label approximate stop arrival times"]
+  CR --> P1_6["1.6 Bus pass and notifications"]
+  P1_6 --> WP17["1.6.1 WP17: Create owner-only digital bus pass and QR representation"]
+  P1_6 --> WP18["1.6.2 WP18: Validate QR pass with valid, expired and revoked outcomes"]
+  P1_6 --> WP19["1.6.3 WP19: Implement basic trip and status notifications"]
+  CR --> P1_7["1.7 Quality, release and records"]
+  P1_7 --> WP20["1.7.1 WP20: Integrate role, route, trip, tracking and pass flows"]
+  P1_7 --> WP21["1.7.2 WP21: Verify unit, API and acceptance criteria for core stories"]
+  P1_7 --> WP22["1.7.3 WP22: Verify GPS permission, stale data and network interruption handling"]
+  P1_7 --> WP23["1.7.4 WP23: Review accessibility and usability of student and driver flows"]
+  P1_7 --> WP24["1.7.5 WP24: Prepare environment configuration and deployment readiness"]
+  P1_7 --> WP25["1.7.6 WP25: Maintain experiment records and linked engineering artefacts"]
+  P1_7 --> WP26["1.7.7 WP26: Run integrated regression and resolve accepted defects"]
+  P1_7 --> WP27["1.7.8 WP27: Apply accessibility and usability corrections"]
+  P1_7 --> WP28["1.7.9 WP28: Stabilize the release and absorb planned corrective rework"]
+  classDef project fill:#123456,color:#ffffff,stroke:#0b213d,stroke-width:3px;
+  classDef summary fill:#dbeafe,color:#102a43,stroke:#3973ac,stroke-width:2px;
+  classDef work fill:#f8fafc,color:#1f2937,stroke:#7b8794;
+  class CR project;
+  class P1_1,P1_2,P1_3,P1_4,P1_5,P1_6,P1_7 summary;
+  class WP01,WP02,WP03,WP04,WP05,WP06,WP07,WP08,WP09,WP10,WP11,WP12,WP13,WP14,WP15,WP16,WP17,WP18,WP19,WP20,WP21,WP22,WP23,WP24,WP25,WP26,WP27,WP28 work;
+
