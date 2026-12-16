@@ -4,7 +4,7 @@ This folder contains the Experiment 2 deliverables built from the Experiment 1 b
 
 ## WBS views
 
-- [Product-based WBS](wbs-product.drawio) — three levels and seven product branches.
+- [Product-based WBS](wbs-product.drawio) — three levels and seven product branches. [Layered Mermaid source](wbs-product.mmd) is also provided; the combined report renders this hierarchy.
 - [Process-based WBS](wbs-process.drawio) — the same WP IDs regrouped by delivery phase.
 - [Geographic allocation view](wbs-geographic.drawio) — illustrative Vellore and Chennai buckets only. Academic allocation view only; this is a solo project and no separate team or second developer is claimed.
 - [Role-based view](wbs-role.drawio) — functional responsibility hats, all held by Yashvendra Singh.
