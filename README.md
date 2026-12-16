@@ -23,7 +23,7 @@ The report proposes React + Vite, Java + Spring Boot, MySQL, REST APIs, Spring W
 
 ## Combined Experiment 1 + 2 package
 
-Start at [the combined submission guide](docs/combined-exp1-exp2-submission.md), which links the separate ten-part Experiment 1 and Experiment 2 records and all deliverables.
+Start at [the combined final report](docs/combined-exp1-exp2-final-report.md), which links the separate ten-part Experiment 1 and Experiment 2 records and all deliverables.
 
 ### Experiment 1
 
@@ -37,11 +37,12 @@ Start at [the combined submission guide](docs/combined-exp1-exp2-submission.md),
 
 - [WBS, estimation and schedule deliverables](docs/exp2-wbs/README.md)
 - Four editable WBS views, 28-entry dictionary, formula-based COCOMO/PERT workbook, schedule CSV, import instructions, editable Excalidraw Gantt, PNG preview and network diagram.
-- ProjectLibre Desktop 1.9.8 outputs are included: [native plan](docs/exp2-wbs/CampusRide.pod), saved baseline in the plan and [ProjectLibre Gantt PDF](docs/exp2-wbs/CampusRide-Gantt.pdf). The app task list contains 28 work packages and 11 milestones in a sequential FS chain, assigned to Yashvendra Singh. It is flat rather than grouped under WBS summary rows; review the professor’s schedule hierarchy requirement before tagging Experiment 2 final. The board view also still has eight stories in GitHub’s default Todo column.
+- ProjectLibre Desktop 1.9.8 outputs are included: [native plan](docs/exp2-wbs/CampusRide.pod), saved baseline in the plan and [ProjectLibre Gantt PDF](docs/exp2-wbs/CampusRide-Gantt.pdf). The app task list contains 28 work packages and 11 milestones in a sequential FS chain, assigned to Yashvendra Singh. It is flat rather than grouped under WBS summary rows; review the professor’s schedule hierarchy requirement before tagging Experiment 2 final. The latest board check placed eight stories in custom columns and left US06 and US10–US12 in GitHub’s default Todo column.
 
 ## Repository structure
 
-- `docs/combined-exp1-exp2-submission.md` — combined index
+- `docs/combined-exp1-exp2-final-report.md` — combined Experiment 1 and 2 report
+- `docs/combined-exp1-exp2-submission.md` — combined artifact index
 - `docs/exp1-process-model.md`, `docs/exp1-record.md`, `docs/exp1-decision-matrix.xlsx`
 - `docs/exp2-wbs/` — four WBS views, dictionary, estimation workbook, import schedule, Gantt/network diagrams and Experiment 2 record
 - `docs/exp3-erd/` through `docs/exp10-ui/` — placeholders for future experiment artefacts
