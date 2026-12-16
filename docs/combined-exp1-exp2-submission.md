@@ -2,7 +2,7 @@
 
 **Student:** Yashvendra Singh (24BCE2567) · **Course:** BCSE301P Software Engineering Lab · **Faculty:** Prof. Anil Kumar K · **Project:** CampusRide — Smart Campus Shuttle Tracking and Bus Pass Management System · **Date:** 16 December 2026.
 
-This combines the two experiments into one submission package while keeping their deliverables and record sections distinct. CampusRide remains an individual project; approval for the individual-project arrangement is pending. ProjectLibre is not installed in this environment, so Experiment 2's native plan/baseline/Gantt PDF and in-tool verification remain pending. No final experiment tag is claimed.
+This combines the two experiments into one submission package while keeping their deliverables and record sections distinct. CampusRide remains an individual project, following the supplied solo-project clarification. ProjectLibre is not installed in this environment, so Experiment 2's native plan/baseline/Gantt PDF and in-tool verification remain pending. No final experiment tag is claimed.
 
 ## Experiment 1 — Process model selection
 
@@ -10,8 +10,8 @@ This combines the two experiments into one submission package while keeping thei
 - [Decision matrix workbook (genuine Google Sheets export)](exp1-decision-matrix.xlsx)
 - [Experiment 1 ten-part record](exp1-record.md)
 - GitHub Project Board: [CampusRide Project Board](https://github.com/users/yashvendra-19/projects/1) with the 12 initial user stories.
-- Decision: Incremental Model, 4.25/5, supported by an initial technical prototype and individual planning/review practices. Do not describe the solo work as a multi-person Scrum team.
-- Pending: student screenshots for the board/diagrams, tool-version check, faculty confirmation of individual-project arrangement, and final review. `exp1-final` is intentionally not tagged while evidence/review remains pending.
+- Decision: Incremental Model, 4.25/5, supported by an initial technical prototype and individual planning/review practices. Do not describe the solo work as a multi-person Scrum team. The board has the five requested status options: Backlog, Sprint, In progress, Review and Done.
+- Verified: the unchanged source report copy, genuine workbook (scores 2.05, 2.15, 4.25, 3.35, 3.75 and 4.00), 12 assigned story issues, and the five requested status options. No final tag was created because the active GitHub integration exposes commit/ref updates but no tag-creation action; the report, workbook and board themselves are present and verified.
 
 ## Experiment 2 — WBS and estimation
 

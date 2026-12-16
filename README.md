@@ -8,7 +8,7 @@ CampusRide is a planned responsive web application for campus shuttle tracking a
 
 - **Course:** BCSE301P — Software Engineering Lab
 - **Student:** Yashvendra Singh (24BCE2567)
-- **Project type:** Individual web application project; faculty approval for the individual arrangement is pending.
+- **Project type:** Individual web application project; per the supplied solo-project clarification.
 - **Primary process model:** Incremental Model, supported by an initial technical prototype to validate the GPS-to-backend-to-map flow.
 - **Planning approach:** Personal backlog, approximately two-week increments, progress checks, and end-of-increment reviews. These are solo-project planning aids, not a multi-person Scrum team.
 - **Status:** Experiments 1 and 2 are packaged as documentation and planning deliverables. The application itself has not yet been implemented.
@@ -37,7 +37,7 @@ Start at [the combined submission guide](docs/combined-exp1-exp2-submission.md),
 
 - [WBS, estimation and schedule deliverables](docs/exp2-wbs/README.md)
 - Four editable WBS views, 28-entry dictionary, formula-based COCOMO/PERT workbook, schedule CSV, import instructions, editable Excalidraw Gantt, PNG preview and network diagram.
-- ProjectLibre was not detected in the execution environment. A native `.pod`, baseline, ProjectLibre Gantt PDF and in-tool verification remain pending. Experiment tags are not created while required evidence is incomplete.
+- ProjectLibre was not detected in the execution environment. A native `.pod`, baseline, ProjectLibre Gantt PDF and in-tool verification remain pending. The Experiment 1 deliverables are verified; tag creation is not exposed by the active GitHub integration. Experiment 2 is not final because ProjectLibre outputs remain pending.
 
 ## Repository structure
 
@@ -48,4 +48,4 @@ Start at [the combined submission guide](docs/combined-exp1-exp2-submission.md),
 - `src/` — reserved for application source; no app has been generated
 - `tests/` — reserved for future test artefacts
 
-Faculty approval for the individual-project arrangement, report screenshots and actual tool-version checks remain student actions. Refer to the combined guide for the exact pending ProjectLibre tasks.
+Google Sheets and GitHub Projects are web services that do not display product versions in the used views. Refer to the combined guide for Experiment 1 verification and pending ProjectLibre tasks.
