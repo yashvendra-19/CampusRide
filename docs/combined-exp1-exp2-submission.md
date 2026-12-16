@@ -18,7 +18,7 @@ The supplied report and original decision matrix are retained in the repository.
 | Ten-part experiment record | [exp1-record.md](exp1-record.md) |
 | GitHub backlog and board | [CampusRide Project Board](https://github.com/users/yashvendra-19/projects/1) |
 
-The workbook’s six model scores are Waterfall 2.05, V-Model 2.15, Incremental 4.25, Spiral 3.35, Prototyping 3.75 and Scrum 4.00. The weights total 100 and Incremental ranks first. Twelve story issues have been created and assigned to the student account. The board includes the requested workflow values: Backlog, Sprint, In Progress, Review and Done. GitHub also displays its built-in issue state (“Todo”) separately from the project’s Status field; the individual project field was checked as Backlog on the sampled issue. Review the board view before taking a screenshot for submission so its displayed grouping matches the requested five-column presentation.
+The workbook’s six model scores are Waterfall 2.05, V-Model 2.15, Incremental 4.25, Spiral 3.35, Prototyping 3.75 and Scrum 4.00. The weights total 100 and Incremental ranks first. Twelve story issues have been created and assigned to the student account. The project has the requested workflow values: Backlog, Sprint, In Progress, Review and Done. In the board view audit, four stories appeared in the custom columns (US02 in Backlog; US01, US03 and US05 in Sprint) and the remaining eight appeared in the default Todo column. All 12 are assigned to the student account, but board placement is partly met. Move US06–US12 and US04 from Todo into the intended custom columns, then confirm that the board displays only the five requested workflow columns before taking submission evidence.
 
 ## Experiment 2 — WBS and estimation
 
@@ -55,7 +55,8 @@ Before Experiment 2 can be marked complete, install a checksum-verified ProjectL
 | Experiment 1 report matches the supplied report | Pass; unchanged report copy |
 | Decision-matrix values and genuine workbook | Pass; scores and formulas inspected |
 | Twelve user-story issues and individual ownership | Pass; issues are assigned to `yashvendra-19` |
-| Five requested project Status values | Pass; values are configured; GitHub also shows a separate built-in “Todo” state |
+| Five requested project Status values | Pass; values are configured |
+| All 12 stories placed in the requested workflow columns | Fail / repair needed; four are in custom columns and eight remain in Todo |
 | Four WBS views and 28 consistent work packages | Pass; XML and identifier coverage checked |
 | Dictionary, PERT/COCOMO formulas and arithmetic | Pass with provisional inputs; formulas inspected and calculations independently checked |
 | Schedule links, milestones and sole resource | Pass for the CSV plan; ProjectLibre application verification pending |
