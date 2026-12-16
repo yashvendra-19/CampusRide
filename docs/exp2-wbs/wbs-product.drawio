@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-16T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="wbs-product" name="Product-based WBS">
+    <mxGraphModel dx="1400" dy="2200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="2400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Product-based WBS&lt;/b&gt;&lt;br&gt;Three levels: whole project → product deliverables → estimable work packages; each WP is 8–80 planned hours." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F2D52;fontColor=#FFFFFF;strokeColor=#0F2D52;align=left;spacingLeft=12;verticalAlign=middle;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="25" y="15" width="1470" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="root_project" value="&lt;b&gt;1 CampusRide&lt;/b&gt;&lt;br&gt;&lt;font color='#475569'&gt;Whole project scope&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#0F172A;align=center;verticalAlign=middle;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="25" y="1203.0" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="branch_1" value="&lt;b&gt;1.1 Project governance and requirements&lt;/b&gt;&lt;br&gt;2 work packages" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#0F172A;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="360" y="147.0" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_1_1" value="&lt;b&gt;1.1.1 · WP01&lt;/b&gt;&lt;br&gt;Plan backlog, increments, risks and repository workflow&lt;br&gt;&lt;font color='#475569'&gt;1.1.1 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="110" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_1_2" value="&lt;b&gt;1.1.2 · WP02&lt;/b&gt;&lt;br&gt;Review student, driver and transport-office requirements&lt;br&gt;&lt;font color='#475569'&gt;1.1.2 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="182" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="branch_2" value="&lt;b&gt;1.2 Architecture and technical prototype&lt;/b&gt;&lt;br&gt;2 work packages" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#0F172A;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="360" y="331.0" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_2_1" value="&lt;b&gt;1.2.1 · WP03&lt;/b&gt;&lt;br&gt;Design modular architecture, API, data and privacy baseline&lt;br&gt;&lt;font color='#475569'&gt;1.2.1 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="294" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_2_2" value="&lt;b&gt;1.2.2 · WP04&lt;/b&gt;&lt;br&gt;Prototype GPS-to-backend-to-map location flow&lt;br&gt;&lt;font color='#475569'&gt;1.2.2 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="366" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="branch_3" value="&lt;b&gt;1.3 Identity, fleet and trip administration&lt;/b&gt;&lt;br&gt;4 work packages" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#0F172A;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="360" y="587.0" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_3_1" value="&lt;b&gt;1.3.1 · WP05&lt;/b&gt;&lt;br&gt;Implement student sign-in and student-role guard&lt;br&gt;&lt;font color='#475569'&gt;1.3.1 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="478" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_3_2" value="&lt;b&gt;1.3.2 · WP06&lt;/b&gt;&lt;br&gt;Implement driver sign-in and driver-role guard&lt;br&gt;&lt;font color='#475569'&gt;1.3.2 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="550" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_3_3" value="&lt;b&gt;1.3.3 · WP07&lt;/b&gt;&lt;br&gt;Manage buses, drivers, routes and ordered stops&lt;br&gt;&lt;font color='#475569'&gt;1.3.3 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="622" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_3_4" value="&lt;b&gt;1.3.4 · WP08&lt;/b&gt;&lt;br&gt;Assign a valid bus and driver to a route trip&lt;br&gt;&lt;font color='#475569'&gt;1.3.4 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="694" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="branch_4" value="&lt;b&gt;1.4 Driver trip and GPS sharing&lt;/b&gt;&lt;br&gt;4 work packages" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#0F172A;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="360" y="915.0" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_4_1" value="&lt;b&gt;1.4.1 · WP09&lt;/b&gt;&lt;br&gt;Implement assigned-trip start and end controls&lt;br&gt;&lt;font color='#475569'&gt;1.4.1 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="806" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_4_2" value="&lt;b&gt;1.4.2 · WP10&lt;/b&gt;&lt;br&gt;Request browser geolocation permission and capture updates&lt;br&gt;&lt;font color='#475569'&gt;1.4.2 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="878" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_4_3" value="&lt;b&gt;1.4.3 · WP11&lt;/b&gt;&lt;br&gt;Validate active trip and persist latest driver location&lt;br&gt;&lt;font color='#475569'&gt;1.4.3 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="950" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_4_4" value="&lt;b&gt;1.4.4 · WP12&lt;/b&gt;&lt;br&gt;Broadcast active bus locations to subscribed students&lt;br&gt;&lt;font color='#475569'&gt;1.4.4 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1022" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="branch_5" value="&lt;b&gt;1.5 Student live tracking and ETA&lt;/b&gt;&lt;br&gt;4 work packages" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#0F172A;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="360" y="1243.0" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_5_1" value="&lt;b&gt;1.5.1 · WP13&lt;/b&gt;&lt;br&gt;Display routes and ordered stops to students&lt;br&gt;&lt;font color='#475569'&gt;1.5.1 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1134" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_5_2" value="&lt;b&gt;1.5.2 · WP14&lt;/b&gt;&lt;br&gt;Render identifiable active-bus markers on the student map&lt;br&gt;&lt;font color='#475569'&gt;1.5.2 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1206" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_5_3" value="&lt;b&gt;1.5.3 · WP15&lt;/b&gt;&lt;br&gt;Show last update time and stale/unavailable status&lt;br&gt;&lt;font color='#475569'&gt;1.5.3 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1278" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_5_4" value="&lt;b&gt;1.5.4 · WP16&lt;/b&gt;&lt;br&gt;Calculate and label approximate stop arrival times&lt;br&gt;&lt;font color='#475569'&gt;1.5.4 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1350" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="branch_6" value="&lt;b&gt;1.6 Bus pass and notifications&lt;/b&gt;&lt;br&gt;3 work packages" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#0F172A;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="360" y="1535.0" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_6_1" value="&lt;b&gt;1.6.1 · WP17&lt;/b&gt;&lt;br&gt;Create owner-only digital bus pass and QR representation&lt;br&gt;&lt;font color='#475569'&gt;1.6.1 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1462" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_6_2" value="&lt;b&gt;1.6.2 · WP18&lt;/b&gt;&lt;br&gt;Validate QR pass with valid, expired and revoked outcomes&lt;br&gt;&lt;font color='#475569'&gt;1.6.2 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1534" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_6_3" value="&lt;b&gt;1.6.3 · WP19&lt;/b&gt;&lt;br&gt;Implement basic trip and status notifications&lt;br&gt;&lt;font color='#475569'&gt;1.6.3 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1606" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="branch_7" value="&lt;b&gt;1.7 Quality, release and records&lt;/b&gt;&lt;br&gt;9 work packages" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#0F172A;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="360" y="2007.0" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_1" value="&lt;b&gt;1.7.1 · WP20&lt;/b&gt;&lt;br&gt;Integrate role, route, trip, tracking and pass flows&lt;br&gt;&lt;font color='#475569'&gt;1.7.1 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1718" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_2" value="&lt;b&gt;1.7.2 · WP21&lt;/b&gt;&lt;br&gt;Verify unit, API and acceptance criteria for core stories&lt;br&gt;&lt;font color='#475569'&gt;1.7.2 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1790" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_3" value="&lt;b&gt;1.7.3 · WP22&lt;/b&gt;&lt;br&gt;Verify GPS permission, stale data and network interruption handling&lt;br&gt;&lt;font color='#475569'&gt;1.7.3 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1862" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_4" value="&lt;b&gt;1.7.4 · WP23&lt;/b&gt;&lt;br&gt;Review accessibility and usability of student and driver flows&lt;br&gt;&lt;font color='#475569'&gt;1.7.4 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="1934" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_5" value="&lt;b&gt;1.7.5 · WP24&lt;/b&gt;&lt;br&gt;Prepare environment configuration and deployment readiness&lt;br&gt;&lt;font color='#475569'&gt;1.7.5 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="2006" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_6" value="&lt;b&gt;1.7.6 · WP25&lt;/b&gt;&lt;br&gt;Maintain experiment records and linked engineering artefacts&lt;br&gt;&lt;font color='#475569'&gt;1.7.6 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="2078" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_7" value="&lt;b&gt;1.7.7 · WP26&lt;/b&gt;&lt;br&gt;Run integrated regression and resolve accepted defects&lt;br&gt;&lt;font color='#475569'&gt;1.7.7 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="2150" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_8" value="&lt;b&gt;1.7.8 · WP27&lt;/b&gt;&lt;br&gt;Apply accessibility and usability corrections&lt;br&gt;&lt;font color='#475569'&gt;1.7.8 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="2222" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="leaf_7_9" value="&lt;b&gt;1.7.9 · WP28&lt;/b&gt;&lt;br&gt;Stabilize the release and absorb planned corrective rework&lt;br&gt;&lt;font color='#475569'&gt;1.7.9 · owner: Yashvendra Singh&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;align=left;spacingLeft=8;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="2294" width="700" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="root_edge_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="root_project" target="branch_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="root_edge_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="root_project" target="branch_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="root_edge_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="root_project" target="branch_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="root_edge_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="root_project" target="branch_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="root_edge_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="root_project" target="branch_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="root_edge_6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="root_project" target="branch_6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="root_edge_7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="root_project" target="branch_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_1_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_1" target="leaf_1_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_1_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_1" target="leaf_1_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_2_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_2" target="leaf_2_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_2_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_2" target="leaf_2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_3_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_3" target="leaf_3_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_3_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_3" target="leaf_3_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_3_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_3" target="leaf_3_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_3_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_3" target="leaf_3_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_4_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_4" target="leaf_4_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_4_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_4" target="leaf_4_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_4_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_4" target="leaf_4_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_4_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_4" target="leaf_4_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_5_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_5" target="leaf_5_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_5_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_5" target="leaf_5_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_5_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_5" target="leaf_5_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_5_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_5" target="leaf_5_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_6_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_6" target="leaf_6_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_6_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_6" target="leaf_6_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_6_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_6" target="leaf_6_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_leaf_7_9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;endArrow=none;" edge="1" parent="1" source="branch_7" target="leaf_7_9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

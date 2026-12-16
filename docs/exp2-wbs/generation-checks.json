@@ -1,0 +1,62 @@
+{
+  "package_count": 28,
+  "package_ids": [
+    "WP01",
+    "WP02",
+    "WP03",
+    "WP04",
+    "WP05",
+    "WP06",
+    "WP07",
+    "WP08",
+    "WP09",
+    "WP10",
+    "WP11",
+    "WP12",
+    "WP13",
+    "WP14",
+    "WP15",
+    "WP16",
+    "WP17",
+    "WP18",
+    "WP19",
+    "WP20",
+    "WP21",
+    "WP22",
+    "WP23",
+    "WP24",
+    "WP25",
+    "WP26",
+    "WP27",
+    "WP28"
+  ],
+  "views": {
+    "product": 7,
+    "process": 6,
+    "geographic": 2,
+    "role": 5
+  },
+  "schedule_rows": 67,
+  "work_days_pert": 137.166667,
+  "cocomo_effort_pm": 7.606565,
+  "cocomo_duration_months": 5.40495,
+  "cocomo_staff": 1.407333,
+  "cocomo_person_days": 152.131292,
+  "cocomo_pert_gap_days": 14.964626,
+  "estimated_cost_inr": 456393.88,
+  "review_milestones": 11,
+  "schedule_start": "2027-01-04",
+  "schedule_finish": "2027-07-14",
+  "xlsx_source_sheets": [
+    "Model Selection Matrix",
+    "Project Characteristic Ratings"
+  ],
+  "exp1_score_formulas": [
+    "=SUMPRODUCT($B$5:$B$10, C5:C10)/100",
+    "=SUMPRODUCT($B$5:$B$10, D5:D10)/100",
+    "=SUMPRODUCT($B$5:$B$10, E5:E10)/100",
+    "=SUMPRODUCT($B$5:$B$10, F5:F10)/100",
+    "=SUMPRODUCT($B$5:$B$10, G5:G10)/100",
+    "=SUMPRODUCT($B$5:$B$10, H5:H10)/100"
+  ]
+}

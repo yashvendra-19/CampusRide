@@ -6,12 +6,12 @@ CampusRide is a planned responsive web application for campus shuttle tracking a
 
 ## Project details
 
-- **Course:** BCSE301P – Software Engineering Lab
+- **Course:** BCSE301P — Software Engineering Lab
 - **Student:** Yashvendra Singh (24BCE2567)
 - **Project type:** Individual web application project; faculty approval for the individual arrangement is pending.
 - **Primary process model:** Incremental Model, supported by an initial technical prototype to validate the GPS-to-backend-to-map flow.
 - **Planning approach:** Personal backlog, approximately two-week increments, progress checks, and end-of-increment reviews. These are solo-project planning aids, not a multi-person Scrum team.
-- **Status:** Experiment 1 baseline and initial backlog preparation. The application itself has not yet been implemented.
+- **Status:** Experiments 1 and 2 are packaged as documentation and planning deliverables. The application itself has not yet been implemented.
 
 ## Scope
 
@@ -21,20 +21,31 @@ The initial scope covers role-based sign-in; route, stop, bus, driver and trip m
 
 The report proposes React + Vite, Java + Spring Boot, MySQL, REST APIs, Spring WebSocket/STOMP, Leaflet with a suitable OpenStreetMap-compatible tile provider, browser Geolocation API, Postman/JUnit, and GitHub Projects. These are planned technologies; versions and actual implementation status will be recorded when verified. No application features are claimed as implemented.
 
-## Experiment 1
+## Combined Experiment 1 + 2 package
 
-- [Process model report](docs/exp1-process-model.md)
-- [Decision-matrix workbook](docs/exp1-decision-matrix.xlsx)
-- Selected model: Incremental (**4.25/5**); Scrum: 4.00, Prototyping: 3.75, Spiral: 3.35, V-Model: 2.15, Waterfall: 2.05.
-- The matrix weights total 100. The project characteristic ratings and model-fit scores are separate measures.
-- Faculty approval for completing the project individually remains pending. Actual software versions and required screenshots remain to be recorded by the student.
+Start at [the combined submission guide](docs/combined-exp1-exp2-submission.md), which links the separate ten-part Experiment 1 and Experiment 2 records and all deliverables.
+
+### Experiment 1
+
+- [Process-model report](docs/exp1-process-model.md)
+- [Decision-matrix workbook](docs/exp1-decision-matrix.xlsx) — genuine export of the connected Google Sheet
+- [Experiment 1 record](docs/exp1-record.md)
+- [CampusRide Project Board](https://github.com/users/yashvendra-19/projects/1) — 12 user stories are assigned to the student.
+- Selected model: Incremental (**4.25/5**); Scrum: 4.00, Prototyping: 3.75, Spiral: 3.35, V-Model: 2.15, Waterfall: 2.05. Weights total 100. Characteristic ratings and model-fit scores are distinct measures.
+
+### Experiment 2
+
+- [WBS, estimation and schedule deliverables](docs/exp2-wbs/README.md)
+- Four editable WBS views, 28-entry dictionary, formula-based COCOMO/PERT workbook, schedule CSV, import instructions, editable Excalidraw Gantt, PNG preview and network diagram.
+- ProjectLibre was not detected in the execution environment. A native `.pod`, baseline, ProjectLibre Gantt PDF and in-tool verification remain pending. Experiment tags are not created while required evidence is incomplete.
 
 ## Repository structure
 
-- `README.md`
-- `docs/exp1-process-model.md` and `docs/exp1-decision-matrix.xlsx`
-- `docs/exp2-wbs/` through `docs/exp10-ui/` for future experiment artefacts
-- `src/` for application source
-- `tests/` for test artefacts
+- `docs/combined-exp1-exp2-submission.md` — combined index
+- `docs/exp1-process-model.md`, `docs/exp1-record.md`, `docs/exp1-decision-matrix.xlsx`
+- `docs/exp2-wbs/` — four WBS views, dictionary, estimation workbook, import schedule, Gantt/network diagrams and Experiment 2 record
+- `docs/exp3-erd/` through `docs/exp10-ui/` — placeholders for future experiment artefacts
+- `src/` — reserved for application source; no app has been generated
+- `tests/` — reserved for future test artefacts
 
-Experiment folders are placeholders for their future lab artefacts. Refer to the [Experiment 1 report](docs/exp1-process-model.md) for scope, ratings, weighted model comparisons, risks, and planned increments.
+Faculty approval for the individual-project arrangement, report screenshots and actual tool-version checks remain student actions. Refer to the combined guide for the exact pending ProjectLibre tasks.

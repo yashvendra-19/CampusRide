@@ -1,0 +1,68 @@
+﻿ID,WBS ID,Task Name,Work Package ID,User Story Trace,Outline Level,Duration,PERT Te (days),Predecessors,Dependency Type,Resource Names,Planned Start,Planned Finish,Milestone,Notes
+1,1.1,Project governance and requirements,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+2,1.1.1,"Plan backlog, increments, risks and repository workflow",WP01,US01–US12,2,3.17d,3.17,,,Yashvendra Singh,2027-01-04,2027-01-07,No,Prioritised backlog and increment plan approved for the solo project.
+3,1.1,Project governance and requirements,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+4,1.1.2,"Review student, driver and transport-office requirements",WP02,US01–US12,2,5.17d,5.17,2,FS,Yashvendra Singh,2027-01-07,2027-01-14,No,"Requirements, open questions and acceptance criteria are recorded; driver and office access remain unconfirmed."
+5,1.2,Architecture and technical prototype,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+6,1.2.1,"Design modular architecture, API, data and privacy baseline",WP03,US01–US12,2,6.33d,6.33,4,FS,Yashvendra Singh,2027-01-14,2027-01-22,No,"Architecture and data/API model cover roles, trips, location freshness and passes."
+7,M01,Increment 1 review,M01,Increment review,2,0d,0.00,6,FS,,2027-01-22,2027-01-22,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+8,1.2,Architecture and technical prototype,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+9,1.2.2,Prototype GPS-to-backend-to-map location flow,WP04,"US09, US03, US04",2,5.17d,5.17,7,FS,Yashvendra Singh,2027-01-22,2027-01-29,No,"A disposable technical prototype demonstrates browser GPS, backend receipt and map-marker update, or records a tested constraint."
+10,1.3,"Identity, fleet and trip administration",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+11,1.3.1,Implement student sign-in and student-role guard,WP05,US01,2,4.17d,4.17,9,FS,Yashvendra Singh,2027-01-29,2027-02-04,No,Valid student credentials grant student access; invalid credentials return a safe error; other roles are denied.
+12,1.3,"Identity, fleet and trip administration",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+13,1.3.2,Implement driver sign-in and driver-role guard,WP06,US07,2,4.17d,4.17,11,FS,Yashvendra Singh,2027-02-05,2027-02-11,No,Only an authorised driver can enter driver functions; unauthorised roles are denied.
+14,M02,Increment 2 review,M02,Increment review,2,0d,0.00,13,FS,,2027-02-11,2027-02-11,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+15,1.3,"Identity, fleet and trip administration",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+16,1.3.3,"Manage buses, drivers, routes and ordered stops",WP07,"US10, US02",2,6.33d,6.33,14,FS,Yashvendra Singh,2027-02-11,2027-02-19,No,Authorised administrator can create/view/update/deactivate records; invalid data is rejected and route-stop order is retained.
+17,1.3,"Identity, fleet and trip administration",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+18,1.3.4,Assign a valid bus and driver to a route trip,WP08,US11,2,4.17d,4.17,16,FS,Yashvendra Singh,2027-02-19,2027-02-25,No,"Trip has valid bus, driver and route; conflicting assignments are rejected or clearly reported."
+19,M03,Increment 3 review,M03,Increment review,2,0d,0.00,18,FS,,2027-02-25,2027-02-25,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+20,1.4,Driver trip and GPS sharing,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+21,1.4.1,Implement assigned-trip start and end controls,WP09,US08,2,4.17d,4.17,19,FS,Yashvendra Singh,2027-02-25,2027-03-03,No,Only the assigned driver starts a trip; ending it stops location sharing.
+22,1.4,Driver trip and GPS sharing,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+23,1.4.2,Request browser geolocation permission and capture updates,WP10,US09,2,5.33d,5.33,21,FS,Yashvendra Singh,2027-03-03,2027-03-11,No,Permission is requested in the driver flow; denial and unavailable GPS are handled without starting unauthorised sharing.
+24,1.4,Driver trip and GPS sharing,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+25,1.4.3,Validate active trip and persist latest driver location,WP11,"US09, US04",2,6.17d,6.17,23,FS,Yashvendra Singh,2027-03-11,2027-03-19,No,Only the authenticated assigned driver for an active trip can update the latest location and timestamp.
+26,M04,Increment 4 review,M04,Increment review,2,0d,0.00,25,FS,,2027-03-19,2027-03-19,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+27,1.4,Driver trip and GPS sharing,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+28,1.4.4,Broadcast active bus locations to subscribed students,WP12,"US03, US04",2,5.33d,5.33,26,FS,Yashvendra Singh,2027-03-19,2027-03-26,No,Location updates reach the matching active-bus subscribers and stop after trip end.
+29,1.5,Student live tracking and ETA,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+30,1.5.1,Display routes and ordered stops to students,WP13,US02,2,5.17d,5.17,28,FS,Yashvendra Singh,2027-03-26,2027-04-02,No,Routes and ordered stops display; unavailable route data has an explicit empty state.
+31,M05,Increment 5 review,M05,Increment review,2,0d,0.00,30,FS,,2027-04-02,2027-04-02,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+32,1.5,Student live tracking and ETA,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+33,1.5.2,Render identifiable active-bus markers on the student map,WP14,US03,2,5.17d,5.17,31,FS,Yashvendra Singh,2027-04-02,2027-04-09,No,Active buses have identifiable markers; inactive buses are not displayed as live.
+34,1.5,Student live tracking and ETA,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+35,1.5.3,Show last update time and stale/unavailable status,WP15,US04,2,4.00d,4.00,33,FS,Yashvendra Singh,2027-04-12,2027-04-15,No,Last-update time is visible and stale/unavailable location is clearly distinguished.
+36,1.5,Student live tracking and ETA,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+37,1.5.4,Calculate and label approximate stop arrival times,WP16,US05,2,4.17d,4.17,35,FS,Yashvendra Singh,2027-04-16,2027-04-22,No,ETA is labelled approximate and suppressed or marked unavailable when input data is stale.
+38,M06,Increment 6 review,M06,Increment review,2,0d,0.00,37,FS,,2027-04-22,2027-04-22,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+39,1.6,Bus pass and notifications,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+40,1.6.1,Create owner-only digital bus pass and QR representation,WP17,US06,2,5.17d,5.17,38,FS,Yashvendra Singh,2027-04-22,2027-04-29,No,Only the pass owner can view the pass; expired or inactive status is visible; QR payload avoids unnecessary personal data.
+41,1.6,Bus pass and notifications,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+42,1.6.2,"Validate QR pass with valid, expired and revoked outcomes",WP18,US12,2,4.17d,4.17,40,FS,Yashvendra Singh,2027-04-29,2027-05-05,No,"Valid, expired and revoked passes produce distinct results without exposing unnecessary personal data."
+43,1.6,Bus pass and notifications,,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+44,1.6.3,Implement basic trip and status notifications,WP19,US08–US11,2,3.17d,3.17,42,FS,Yashvendra Singh,2027-05-05,2027-05-10,No,Selected trip/status notifications communicate state changes without claiming an external delivery integration.
+45,M07,Increment 7 review,M07,Increment review,2,0d,0.00,44,FS,,2027-05-10,2027-05-10,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+46,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+47,1.7.1,"Integrate role, route, trip, tracking and pass flows",WP20,US01–US12,2,5.17d,5.17,45,FS,Yashvendra Singh,2027-05-10,2027-05-17,No,End-to-end flows use agreed interfaces and preserve role and active-trip checks.
+48,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+49,1.7.2,"Verify unit, API and acceptance criteria for core stories",WP21,US01–US12,2,7.00d,7.00,47,FS,Yashvendra Singh,2027-05-17,2027-05-26,No,Test cases cover the acceptance criteria and outcomes are recorded when implementation exists.
+50,M08,Increment 8 review,M08,Increment review,2,0d,0.00,49,FS,,2027-05-26,2027-05-26,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+51,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+52,1.7.3,"Verify GPS permission, stale data and network interruption handling",WP22,"US03–US05, US09",2,5.33d,5.33,50,FS,Yashvendra Singh,2027-05-26,2027-06-03,No,"Permission denial, stale coordinates, disconnect/reconnect and inaccurate ETA cases have defined checks."
+53,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+54,1.7.4,Review accessibility and usability of student and driver flows,WP23,US01–US09,2,4.17d,4.17,52,FS,Yashvendra Singh,2027-06-03,2027-06-09,No,Core screens are reviewed against a documented usability checklist and findings are tracked.
+55,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+56,1.7.5,Prepare environment configuration and deployment readiness,WP24,US01–US12,2,5.33d,5.33,54,FS,Yashvendra Singh,2027-06-09,2027-06-16,No,Configuration and deployment checklist are documented; no secrets are committed.
+57,M09,Increment 9 review,M09,Increment review,2,0d,0.00,56,FS,,2027-06-16,2027-06-16,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+58,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+59,1.7.6,Maintain experiment records and linked engineering artefacts,WP25,Experiments 1–10,2,5.17d,5.17,57,FS,Yashvendra Singh,2027-06-16,2027-06-23,No,"Record sections link consistent artefacts, note actual tool versions, and identify pending evidence."
+60,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+61,1.7.7,Run integrated regression and resolve accepted defects,WP26,US01–US12,2,4.17d,4.17,59,FS,Yashvendra Singh,2027-06-23,2027-06-29,No,Regression results are recorded and in-scope defects are resolved or explicitly deferred.
+62,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+63,1.7.8,Apply accessibility and usability corrections,WP27,US01–US09,2,3.17d,3.17,61,FS,Yashvendra Singh,2027-06-30,2027-07-05,No,Accepted usability findings are corrected and rechecked against the checklist.
+64,M10,Increment 10 review,M10,Increment review,2,0d,0.00,63,FS,,2027-07-05,2027-07-05,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
+65,1.7,"Quality, release and records",,,1,,,,,,,,No,Summary row; duration and dates roll up from children.
+66,1.7.9,Stabilize the release and absorb planned corrective rework,WP28,US01–US12,2,7.00d,7.00,64,FS,Yashvendra Singh,2027-07-05,2027-07-14,No,Release readiness review closes critical defects or records justified deferrals and residual risks.
+67,M11,Increment 11 review,M11,Increment review,2,0d,0.00,66,FS,,2027-07-14,2027-07-14,Yes,Zero-duration review milestone; the next task is finish-to-start linked to this review.
