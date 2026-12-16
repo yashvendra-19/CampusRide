@@ -36,7 +36,9 @@ The project was described, six project factors were rated, six candidate models 
 
 CampusRide serves students, drivers and a transport administrator. Students view routes, stops, active buses, estimated arrivals and their passes. Drivers manage assigned trips and share location during a trip. The administrator maintains buses, drivers, routes, stops, assignments and passes. Browser geolocation and an external map tile provider are dependencies. The first version excludes dedicated GPS hardware, guaranteed background tracking, machine-learning ETA prediction and unconfirmed institutional integrations.
 
-**Project-factor ratings (1–5):** requirement clarity 3; expected change 4; technical risk 4; need for early delivery 4; user availability 3; documentation/compliance need 3. The ratings are reasoned project judgements.
+**Project-factor ratings (1–5) and reasons:** Requirement clarity is 3 because the main functions are known, but route/stop data, ETA rules and alert behaviour still need validation. Expected requirement change is 4 because feedback may alter tracking, route, pass and notification requirements. Technical risk is 4 because GPS accuracy, intermittent connectivity, real-time updates and location privacy are uncertain. Need for early delivery is 4 because the basic map and live-tracking flow should be demonstrated early. User availability for feedback is 3: students should be reachable, while driver and transport-office access needs confirmation. Documentation/compliance need is 3 because lab documentation is required and location access needs care; no additional regulatory regime is assumed. These are reasoned ratings, not measured facts.
+
+**Shortlisted process models:** Waterfall completes requirements, design, implementation, testing and deployment sequentially; it is less adaptable if GPS, ETA or UI requirements change. V-Model pairs each development phase with a corresponding test level; it supports traceability but is comparatively rigid for a solo, evolving project. Incremental delivers planned feature sets in successive releases, allowing early tracking functionality and manageable scope. Spiral repeats planning, risk analysis, engineering and evaluation; its risk focus is useful, though formal cycle overhead is high for this project size. Prototyping builds a quick model to clarify uncertainty; it can test GPS, maps and updates but is not a complete delivery strategy by itself. Scrum plans fixed-length sprints from a backlog and uses reviews and retrospectives; it supports change and feedback, while full team roles and ceremonies do not fit a one-person project.
 
 **Candidate models and scores:** Waterfall 2.05; V-Model 2.15; Incremental 4.25; Spiral 3.35; Prototyping 3.75; Scrum 4.00.
 
@@ -82,7 +84,7 @@ Decompose the planned work into product, process, geographic and role views, and
 
 ### 3. Tools
 
-Python 3.12.16 with openpyxl 3.1.5 was used to generate and inspect workbook and diagram artefacts. ProjectLibre Desktop 1.9.8 was used for the native plan, baseline and Gantt PDF. Versions of the Excalidraw and diagrams.net viewers were not recorded.
+Python 3.12.16 with openpyxl 3.1.5 was used to generate and inspect workbook and diagram artefacts. ProjectLibre Desktop 1.9.8 was observed in the application used for the native plan, baseline and Gantt PDF; the host identity and whether this was the student’s personal desktop were not verified. Versions of the Excalidraw and diagrams.net viewers were not recorded.
 
 ### 4. Brief theory
 
@@ -98,11 +100,11 @@ Under `docs/exp2-wbs/`: four editable Draw.io WBS views (`wbs-product.drawio`, `
 
 ### 7. Consistency check
 
-The 28 WP identifiers are consistent across the four WBS views, dictionary, PERT workbook and schedule. Estimates satisfy positive O/M/P values with P≥M≥O. The native plan contains all 28 work packages and 11 milestones, uses a serial FS chain and one student resource. Its assumed start date, 4 January 2027, is a planning assumption, not an actual start. The plan is flat and does not show WBS summary rows.
+The generation manifest records all 28 WP identifiers and four views; a fresh visual 100% parent-child scope audit is not evidenced here. Dictionary/workbook/schedule consistency is not fully reverified in the original application in this pass. Estimates satisfy positive O/M/P values with P≥M≥O. The native plan contains all 28 work packages and 11 milestones, uses a serial FS chain and one student resource. Its assumed start date, 4 January 2027, is a planning assumption, not an actual start. The plan is flat and does not show WBS summary rows.
 
 ### 8. Result
 
-For the provisional 3.0 KLOC input, Basic COCOMO organic mode gives 7.61 person-months, 5.40 months and 1.41 average staff. At the illustrative rate of ₹60,000 per person-month, estimated cost is approximately ₹456,394. PERT work-package durations total 137.17 working days, about 14.96 person-days above the macro COCOMO effort when expressed at eight hours per workday. These are distinct estimate views and remain provisional; the workbook formulas were inspected, but Excel's recalculation engine was not run as part of this audit.
+For the provisional 3.0 KLOC input, Basic COCOMO organic mode gives 7.61 person-months, 5.40 months and 1.41 average staff. At the illustrative rate of ₹60,000 per person-month, estimated cost is approximately ₹456,394. Using 20 working days per month for comparison, COCOMO effort is 7.606565 person-months × 20 = 152.1313 person-days. The PERT package total is 137.1667 working days (person-days at one full-time resource). Therefore PERT is 14.9646 person-days lower than COCOMO (152.1313 − 137.1667), or 0.7482 person-months at this conversion. This gap compares a macro estimate and a bottom-up task estimate; it does not make the two methods interchangeable. These are distinct estimate views and remain provisional; the workbook formulas were inspected, but Excel's recalculation engine was not run as part of this audit.
 
 ### 9. Repository and status
 
