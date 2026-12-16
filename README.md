@@ -37,7 +37,7 @@ Start at [the combined submission guide](docs/combined-exp1-exp2-submission.md),
 
 - [WBS, estimation and schedule deliverables](docs/exp2-wbs/README.md)
 - Four editable WBS views, 28-entry dictionary, formula-based COCOMO/PERT workbook, schedule CSV, import instructions, editable Excalidraw Gantt, PNG preview and network diagram.
-- ProjectLibre was not detected in the execution environment. A native `.pod`, baseline, ProjectLibre Gantt PDF and in-tool verification remain pending. The Experiment 1 deliverables are verified; tag creation is not exposed by the active GitHub integration. Experiment 2 is not final because ProjectLibre outputs remain pending.
+- ProjectLibre was not detected in the execution environment. A native `.pod`, baseline, ProjectLibre Gantt PDF and in-tool verification remain pending. Experiment 1 deliverables were verified and tagged `exp1-final`. Experiment 2 is not final because ProjectLibre outputs remain pending.
 
 ## Repository structure
 

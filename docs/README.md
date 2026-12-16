@@ -8,4 +8,4 @@ This directory holds the combined Experiment 1 and 2 submission package while ke
 - [Experiment 2 WBS, estimates and schedule](exp2-wbs/README.md)
 - `exp3-erd/` through `exp10-ui/` contain placeholders for their future lab artifacts.
 
-Faculty approval for the individual project remains pending. ProjectLibre-native Experiment 2 outputs and final tags are pending.
+The five requested workflow status options are present on the board. Experiment 1 deliverables were verified and tagged `exp1-final`. ProjectLibre-native Experiment 2 outputs remain pending; `exp2-final` has not been created.
